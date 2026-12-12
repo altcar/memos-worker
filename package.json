@@ -9,6 +9,14 @@
 		"start": "npx wrangler dev"
 	},
 	"devDependencies": {
-		"wrangler": "^4.33.0"
+		"wrangler": "^4.173.1"
+	},
+	"overrides": {
+		"defu": "6.1.5",
+		"miniflare": "5.20261208.1",
+		"sharp": "0.35.5",
+		"undici": "8.13.1",
+		"ws": "8.23.1",
+		"zod": "4.6.6"
 	}
 }
